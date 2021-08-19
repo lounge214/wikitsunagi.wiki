@@ -4,4 +4,4 @@ Welcome to the wikitsunagi wiki!
   |
   |-
 
--suggestion: 模範解答
+-　suggestion: 模範解答
