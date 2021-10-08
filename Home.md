@@ -8,6 +8,12 @@ Welcome to the wikitsunagi wiki!
 ```docker-compose up```
 
 ## webAPIの使用方法
+### 説明
+weblio辞書のランキングを参考にしている. 
+(リンク : [https://www.weblio.jp/ranking/computer](https://www.weblio.jp/ranking/computer))
+
+日にちごとのデイリーランキングがカテゴリーごとに表示されるので, それらを指定することでデータを取得することができる.
+### 使い方
 - スクレイピング : ```questions/scraping?category=〇〇&date=〇〇```
     - categoryを指定しなければ, ['computer', 'engineering', 'academic','culture', 'healthcare', 'hobby', 'sports', 'nature', 'food', 'people']の全てのカテゴリのランキング上位50単語ずつがDBに保存される. 
 - DBの日付の取得 : ```questions/show/column/date```
