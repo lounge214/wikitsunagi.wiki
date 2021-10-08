@@ -6,3 +6,8 @@ Welcome to the wikitsunagi wiki!
 ## コンテナの起動方法
 
 ```docker-compose up```
+
+## webAPIの使用方法
+- DBの日付の取得 : ```questions/show/column/date```
+- DBのカテゴリの取得 :  ```questions/show/column/category```
+- DBの単語の取得 : ```questions/show/contents?category=〇〇&date=〇〇&num=〇```
