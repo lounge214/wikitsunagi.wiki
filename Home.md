@@ -21,3 +21,7 @@ weblio辞書のランキングを参考にしている.
 - DBのに登録されているカテゴリの取得 :  ```questions/show/column/category```
 - DBの単語の取得 : ```questions/show/contents?category=〇〇&date=〇〇&num=〇```
     - 例) ```questions/show/contents?category=computer&date=20211009&num=5```
+
+### エラーの回避方法
+## exit_code1みたいなやつの解決方法
++ /wikitsunagi/tmp/pidsのディレクトの中のserver.pidを消去
